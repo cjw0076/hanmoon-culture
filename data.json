@@ -1,0 +1,1573 @@
+{
+"meta": {
+"data_grade": "REAL",
+"note": "REAL open cultural-pattern records ingested from 공공데이터포털 (한국문화정보원/KCISA). NO API key, NO login. colors/motifs/mood/symbolism are DERIVED from each record's real 설명/분류 text via a grounded lexicon — every tag literally occurs in the source record.",
+"provider": "한국문화정보원(KCISA) · 공공데이터포털",
+"sources": [
+{
+"dataset": "한국전통문양 형태별 식물문",
+"file": "plant_pattern.csv",
+"page": "https://www.data.go.kr/data/2921436/fileData.do",
+"rows_read": 9048,
+"rows_ingested": 9048
+},
+{
+"dataset": "디자인문양",
+"file": "design_pattern.csv",
+"page": "https://www.data.go.kr/data/15069701/fileData.do",
+"rows_read": 1800,
+"rows_ingested": 1800
+},
+{
+"dataset": "형태별문양 기타문",
+"file": "etc_pattern.csv",
+"page": "https://www.data.go.kr/data/15069764/fileData.do",
+"rows_read": 868,
+"rows_ingested": 868
+}
+],
+"total_records": 11716,
+"license": "저작권확보(저작권출처표시) / 공공누리 — 출처표시",
+"derived_field_coverage": {
+"records_with_color": 558,
+"records_with_extra_motif": 10887,
+"records_with_symbolism": 1908
+},
+"honest_limitation": "원천 이미지(.ai 벡터)는 번들하지 않음 — 메타데이터/설명 기반 텍스트 검색 인덱스. 이미지 임베딩(CLIP)은 GPU 게이트."
+},
+"stats": {
+"n_records": 11716,
+"embedding_dim": 1647,
+"categories": {
+"식물문": 10038,
+"자연산수문": 60,
+"인물문": 92,
+"동물문": 232,
+"인공물문": 52,
+"기하문": 260,
+"문자문": 60,
+"복합문": 28,
+"기타문": 894
+},
+"eras": {
+"전통": 11716
+}
+},
+"examples": [
+{
+"brief": "연꽃 무늬 차분한 우아한 청자색",
+"product": "에코백",
+"title": "에코백 · 연꽃무늬수막새 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"꽃",
+"식물문",
+"연꽃"
+],
+"provenance": [
+{
+"id": "DESIGN_PATTERN-00387",
+"name_ko": "연꽃무늬수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=857&did=52071&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.4323
+},
+{
+"id": "DESIGN_PATTERN-00388",
+"name_ko": "연꽃무늬수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=858&did=52112&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.4323
+},
+{
+"id": "DESIGN_PATTERN-00389",
+"name_ko": "연꽃무늬수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=859&did=52113&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.4323
+},
+{
+"id": "DESIGN_PATTERN-00390",
+"name_ko": "연꽃무늬수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=860&did=52114&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.4323
+}
+]
+},
+{
+"brief": "용 무늬 강인한 권위 있는",
+"product": "넥타이",
+"title": "넥타이 · 꽃문(花文) 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"구름",
+"구슬",
+"국화",
+"꽃",
+"소나무",
+"식물문",
+"연꽃",
+"용",
+"원"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-07336",
+"name_ko": "꽃문(花文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "권위·왕실",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=6544&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4148
+},
+{
+"id": "DESIGN_PATTERN-00817",
+"name_ko": "연꽃무늬 수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1375&did=58010&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.3791
+},
+{
+"id": "PLANT_PATTERN-01264",
+"name_ko": "국화문(菊花文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=6501&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.3678
+},
+{
+"id": "DESIGN_PATTERN-00204",
+"name_ko": "연꽃무늬 수막새",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1231&did=57999&reffer=shape",
+"license": "저작권확보(저작권출처표시)",
+"match_score": 0.3675
+}
+]
+},
+{
+"brief": "구름 무늬 부드러운 유려한",
+"product": "스카프",
+"title": "스카프 · 꽃문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"구름",
+"꽃",
+"식물문"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-02788",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=23576&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4579
+},
+{
+"id": "PLANT_PATTERN-02822",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=23705&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4579
+},
+{
+"id": "PLANT_PATTERN-04353",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=61270&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4579
+},
+{
+"id": "PLANT_PATTERN-08104",
+"name_ko": "꽃문(花文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=14246&reffer=shape&dpid=142&sType=04",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4579
+}
+]
+},
+{
+"brief": "국화 꽃 화려한 전통",
+"product": "포장지",
+"title": "포장지 · 국화문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"국화",
+"꽃",
+"식물문"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-00589",
+"name_ko": "국화문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=44024&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.8588
+},
+{
+"id": "PLANT_PATTERN-01895",
+"name_ko": "국화문(菊花文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=11493&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.8588
+},
+{
+"id": "PLANT_PATTERN-01454",
+"name_ko": "국화문(菊花文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=20564&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.8588
+},
+{
+"id": "PLANT_PATTERN-00354",
+"name_ko": "국화문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=28790&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.8588
+}
+]
+},
+{
+"brief": "기하 문양 단순한 모던한",
+"product": "머그컵",
+"title": "머그컵 · 꽃문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"기하",
+"꽃",
+"식물문"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-06323",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=77349&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.3559
+},
+{
+"id": "PLANT_PATTERN-06178",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=78434&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.3559
+},
+{
+"id": "PLANT_PATTERN-06763",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=79203&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.3559
+},
+{
+"id": "PLANT_PATTERN-06224",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=78264&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.3559
+}
+]
+},
+{
+"brief": "나비 무늬 경쾌한 봄",
+"product": "엽서",
+"title": "엽서 · 꽃문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,60.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,300.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(60.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(180.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g><g transform=\"translate(420.0,420.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#5b8a72\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#c9a13b\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"꽃",
+"나비",
+"식물문"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-03541",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34697&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4427
+},
+{
+"id": "PLANT_PATTERN-03500",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34241&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4427
+},
+{
+"id": "PLANT_PATTERN-03513",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34725&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4427
+},
+{
+"id": "PLANT_PATTERN-03515",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34727&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.4427
+}
+]
+},
+{
+"brief": "대나무 소나무 단정한",
+"product": "족자",
+"title": "족자 · 꽃문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(180.0,60.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(300.0,60.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(420.0,60.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(60.0,180.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(180.0,180.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(300.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(420.0,180.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(60.0,300.0) rotate(270) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(180.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(300.0,300.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(420.0,300.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(60.0,420.0) rotate(0) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(180.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(300.0,420.0) rotate(90) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g><g transform=\"translate(420.0,420.0) rotate(180) scale(1.200)\"><ellipse cx=\"26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(0 26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(60 13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(120 -13.0 22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-26.0\" cy=\"0.0\" rx=\"16\" ry=\"9\" transform=\"rotate(180 -26.0 0.0)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"-13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(240 -13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><ellipse cx=\"13.0\" cy=\"-22.5\" rx=\"16\" ry=\"9\" transform=\"rotate(300 13.0 -22.5)\" fill=\"#f7f4ec\" opacity=\"0.85\"/><circle r=\"10\" fill=\"#f7f4ec\"/></g></svg>",
+"palette": [
+"#f7f4ec"
+],
+"motif_tags": [
+"구슬",
+"꽃",
+"대나무",
+"별",
+"소나무",
+"식물문",
+"원",
+"태극",
+"학"
+],
+"provenance": [
+{
+"id": "PLANT_PATTERN-04111",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=58077&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.6305
+},
+{
+"id": "PLANT_PATTERN-08655",
+"name_ko": "대나무문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=77985&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5923
+},
+{
+"id": "PLANT_PATTERN-08690",
+"name_ko": "대나무문(竹文)",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "장수(長壽)",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=6332&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.526
+},
+{
+"id": "PLANT_PATTERN-06535",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=79313&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5074
+}
+]
+},
+{
+"brief": "물결 파도 역동적인",
+"product": "티셔츠",
+"title": "티셔츠 · 기타문 기반",
+"svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\"><rect width=\"480\" height=\"480\" fill=\"#f7f4ec\"/><g transform=\"translate(60.0,60.0) rotate(270) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(180.0,60.0) rotate(90) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(300.0,60.0) rotate(180) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(420.0,60.0) rotate(90) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(60.0,180.0) rotate(0) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(180.0,180.0) rotate(0) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(300.0,180.0) rotate(180) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(420.0,180.0) rotate(270) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(60.0,300.0) rotate(270) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(180.0,300.0) rotate(90) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(300.0,300.0) rotate(0) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(420.0,300.0) rotate(180) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(60.0,420.0) rotate(90) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(180.0,420.0) rotate(0) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(300.0,420.0) rotate(180) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g><g transform=\"translate(420.0,420.0) rotate(90) scale(1.200)\"><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5 Q20,30 0,12 Q-20,32 -40,10 Z\" fill=\"#5b8a72\" opacity=\"0.8\"/><path d=\"M-40,10 Q-20,-30 0,-5 Q20,-35 40,5\" fill=\"none\" stroke=\"#c9a13b\" stroke-width=\"3\"/></g></svg>",
+"palette": [
+"#5b8a72",
+"#c9a13b",
+"#f7f4ec"
+],
+"motif_tags": [
+"구름",
+"국화",
+"기타문",
+"꽃",
+"물결",
+"식물문",
+"원",
+"파도"
+],
+"provenance": [
+{
+"id": "ETC_PATTERN-00435",
+"name_ko": "기타문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "기타문",
+"symbolism": "장수(長壽)",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=6893&reffer=shape&dpid=2&sType=0-136",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5978
+},
+{
+"id": "ETC_PATTERN-00427",
+"name_ko": "기타문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "기타문",
+"symbolism": "장수(長壽)",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=6384&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5978
+},
+{
+"id": "PLANT_PATTERN-00260",
+"name_ko": "국화문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=21353&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5893
+},
+{
+"id": "PLANT_PATTERN-06261",
+"name_ko": "꽃문",
+"name_en": "",
+"era": "전통",
+"holder": "한국문화정보원(KCISA) · 공공데이터포털",
+"category": "식물문",
+"symbolism": "",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=77906&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)",
+"match_score": 0.5007
+}
+]
+}
+],
+"browse": [
+{
+"id": "PLANT_PATTERN-05305",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "여러 가지 꽃의 형태를 나타낸 문양으로 인간의 기원이나 바람이 소재선택의 기준이 되었다. 꽃은 각 시대의 사회적 배경과 사조, 토착신앙이라든가 종교 등에 따라서 각기 특색이 있으며 상징적인 뜻을 지니고 있다. 정확한 유래와 의미는 파악하기 어렵지만 도자나 회화 등 다양한 유물에 표현되었다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=82274&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-02471",
+"name_ko": "기타",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 기타",
+"colors": [],
+"motifs": [
+"식물문"
+],
+"symbolism": "",
+"description": "식물문의 하위분류에 들어가지 않는 기타의 식물 표현이 여기에 해당한다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=32908&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06468",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"잎사귀",
+"꽃"
+],
+"symbolism": "",
+"description": "은장도의 손잡이와 뚜껑부분에 잎사귀무늬를 새겼다. 잎은 줄기를 따라 빼곡하게 붙은 모습이다. 은장도에는 활짝 핀 꽃으로 표현한 장식을 매달았다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=80153&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-01616",
+"name_ko": "장릉 장명등",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"구슬",
+"꽃"
+],
+"symbolism": "",
+"description": "구슬이음문과 연꽃의 복잡한 요소를 제거하고 곡선을 강조하여 보다 간결하고 단순한 느낌을 더하였다. 활짝 핀 연꽃은 귀금속·보석류나 화장품류 등으로 폭넓게 활용 가능하다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=428&did=62259&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00791",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"description": "국화는 동양에서 재배하는 관상식물 가운데 가장 역사가 오래된 꽃이며 매화, 난초, 대나무와 함께 사군자의 하나로 귀하게 여겨 왔다. 원산지는 중국이며 재배를 시작한 시기는 당대이전으로 추정된다. 국화는 「양화소록(養花小錄)」에서 고려 충숙왕 때 전래된 것으로 기록되어 있는데, 이때 국화에 대한 중국의 문화적 인식과 관념도 그대로 전해졌다. 국화 중에 특히 황국은 신비한 영약으로 이를 달여 마시면 장수한다고 믿었으며, 장수를 기원하는 의미에서 환갑, 진갑 등의 헌화로도 사용되었다. 국화문은 수술부분을 중심으로 작고 얇은 꽃잎이 촘촘히 붙어 있어 도안화하기에 매우 적당하다. 절지형 국화무늬는 꽃과 끝이 여러 갈래로 나누어진 잎을 줄기에 연결시켜 완전한 국화로 표현하였는데 주로 11, 12세기의 상감청자에 집중적으로 나타난다. 꽃부분만을 따서 도안화한 국화무늬는 13세기를 기점으로 출현하였다. 국화무늬는 중심 무늬외에도 보조무늬로 사용된 예가 많은데 이러한 형상은 도안화하기 쉬운 국화꽃의 생김새에서 기인한 것으로 추측된다. 보조무늬로 사용된 경우에는 주로 꽃잎만을 구성하거나 꽃잎을 중심으로 작은 잎들이 조그맣게 붙어 있는 형태이다. 국화는 맑은 아취와 높은 절개를 상징하는 꽃이다. 또한 늦은 서리를 견디면서 그 청초한 모습을 잃지 않는 국화의 생태는 길상의 징조 또는 상서의 상징으로 받아들여졌다. 국화는 고려시대 도자기와 나전칠기 등에서 많이 나타난다. 국화가 핀 뜰에 참새가 날아드는 풍경은 민화 등에서 주로 그려졌다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=69941&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01186",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움",
+"description": "국화는 찬 서리를 맞고서도 그 우아한 형태를 잃지 않는다고 하여 선비의 절개와 굳은 기상을 표현하는 사군자였다. 또한 국화는 길상의 징조나 상서의 상징, 고상함과 품위의 의미로도 받아들여졌다. 국화는 영초(齡草)나 옹초(翁草)라고 불렸는데, 이는 장수를 의미하기 때문이다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=3765&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-08779",
+"name_ko": "덩굴문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 덩굴문",
+"colors": [],
+"motifs": [
+"식물문",
+"구슬",
+"꽃"
+],
+"symbolism": "",
+"description": "막새면의 주 덩굴이 여러 갈래로 갈라지며 갈라진 덩굴의 끝부분은 꽃을 양각으로 표현하였다. 꽃받침은 좌우가 밖으로 벌어져 동그랗게 말인 형상이다. 꽃받침 안쪽으로 삼각형 꼴의 꽃잎을 표현하였다. 주연부분은 구슬이음문양으로 장식하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=24678&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01542",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"소나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움",
+"description": "국화문은 가을에 피는 대표적인 꽃으로, 매화·난초·대나무와 함께 사군자 중의 하나이다. 동진시대의 시인 도연명이 지조를 굽히기 싫어 관직을 버리고 고향에 돌아와 국화와 소나무를 벗하면서 일생을 보냈다고 하는 일화가 있는데 이 일화에 연유하여 국화는 일반인들에게 맑은 아취와 높은 절개를 지닌 꽃으로 자리 잡게 되었다. 또한 늦서리에도 아랑곳하지 않고 청초한 모습을 잃지 않는다 하여 길상·상서·장수의 의미를 지니며 높은 절개의 상징으로 받아 들여졌다. 특히 떡살의 꽃문양 중에서도 가장 많이 쓰이는데, 장수의 의미로 쓰인다. 소국은 길상의 의미로, 대국은 정토의 의미로 쓰인다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=10329&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-05991",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [
+"보라"
+],
+"motifs": [
+"식물문",
+"잎사귀",
+"꽃"
+],
+"symbolism": "",
+"description": "베갯모의 보라색 바탕에 두 송이의 무궁화를 수놓아 장식하였다. 활짝 핀 무궁화는 노란 암술과 여러 장의 홑꽃잎으로 이루어졌다. 무궁화 뒤로 작은 잎사귀와 꽃봉오리가 보인다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=74820&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00500",
+"name_ko": "부네탈",
+"category": "인물문",
+"category_path": "디자인문양 > 인물문 > 얼굴문",
+"colors": [],
+"motifs": [
+"인물문",
+"달"
+],
+"symbolism": "벽사(辟邪)·액막이",
+"description": "사람의 얼굴을 해학적으로 표현하였다. 얼굴형이 달걀형이다. 반달 같은 눈썹과 오뚝한 코, 조그마한 입을 가졌고, 두 눈을 감고 있다. 양 볼에 연지를 찍고 예쁘게 웃고 있는 모습이다. 얼굴문양은 벽사의 의미를 지닌다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1599&did=61591&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00950",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"description": "국화는 동양에서 재배하는 관상식물 가운데 역사가 가장 오래된 꽃이며 매화, 난초, 대나무와 함께 사군자의 하나로 귀하게 여겨왔다. 원산지는 중국이며 재배를 시작한 시기는 당대이전으로 추정된다.  국화는 고려 충숙왕 때 전래된 것으로 『양화소록(養花小錄)』에 기록되어 있는데, 이때 국화에 대한 중국의 문화적 인식과 관념도 그대로 전해졌다. 국화 중에 특히 황국은 신비한 영약으로 이를 달여 마시면 장수한다고 믿었으며, 장수를 기원하는 의미에서 환갑, 진갑 등의 헌화로도 사용되었다. 국화문은 수술부분을 중심으로 작고 얇은 꽃잎이 촘촘히 붙어 있어 도안화하기에 매우 적당하다. 절지형 국화무늬는 꽃과 끝이 여러 갈래로 나누어진 잎을 줄기에 연결시켜 완전한 국화로 표현하였는데 주로 11, 12세기의 상감청자에 집중적으로 나타난다. 꽃부분만을 따서 도안화한 국화무늬는 13세기를 기점으로 등장하였다. 국화무늬는 중심무늬 외에도 보조무늬로 사용된 예가 많은데 이러한 형상은 도안화하기 쉬운 국화꽃의 생김새에서 기인한 것으로 추측된다. 보조무늬로 사용된 경우에는 주로 꽃잎만을 구성하거나 꽃잎을 중심으로 작은 잎들이 조그맣게 붙어 있는 형태이다.  국화는 맑은 아취와 높은 절개를 상징하는 꽃이다. 또한 국화의 생태는 늦은 서리를 견디면서 그 청초한 모습을 잃지 않아 길상의 징조 또는 상서의 상징으로 받아들여졌다. 국화무늬는 고려시대 도자기와 나전칠기 등에서 많이 나타난다. 국화가 핀 뜰에 참새가 날아드는 풍경은 민화 등에서 주로 그려졌다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=78010&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-08313",
+"name_ko": "나무문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 나무문",
+"colors": [],
+"motifs": [
+"식물문"
+],
+"symbolism": "",
+"description": "나무는 하늘과 땅을 이어주는 다리를 상징한다. 정확한 유래와 의미는 알 수 없지만 도자기와 회화 등에 다양한 종류의 나무를 표현하여 장식하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=77214&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-03517",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"기하",
+"문자",
+"꽃",
+"산"
+],
+"symbolism": "",
+"description": "인물문, 동물문, 식물문, 인공물문, 자연산수문, 문자문, 기하문, 복합문에 분류에 속하지 않는 문양이 기타에 해당한다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34441&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00614",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"구슬",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "막새의 중앙에 원을 돌려 씨방을 표현하였다. 씨방 속에는 1개의 둥근 씨가 들어있다. 씨방 주위로 꽃잎이 돋아있다. 타원형의 12엽(葉)의 꽃잎이 돋아나있고 꽃잎사이로 삼각형태의 사이잎이 배치되었다. 막새 가장자리에는 한 줄의 구슬이음문이 돌아간다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=52717&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01408",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"국화",
+"꽃"
+],
+"symbolism": "",
+"description": "연판문은 연꽃의 꽃잎을 펼쳐 놓은 모양을 도안화시켜 연속무늬를 구성한 것을 말한다. 이러한 형태는 주로 도자기의 어깨부분이나 굽 혹은 저부의 둘레에 사용되었는데 이는 연꽃이 지닌 특별한 상징적 의미가 있기 때문이다. 즉 도자기 등 그릇의 둘레에 연판문양이 들어감으로써 그 물건의 비범성과 청정함을 나타내어 일반의 비속한 존재와 구별하고자 하는 데 목적이 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=8472&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-07104",
+"name_ko": "꽃문(花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문(花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "꽃은 현세에서의 복(福)을 뜻하는 무늬이다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=2024&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06851",
+"name_ko": "꽃문(花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문(花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "원형의 테두리 안에 사각형이 음각되어 있고, 그 안에 꽃문양이 새겨져 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=661&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01144",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"꽃"
+],
+"symbolism": "길상(吉祥) · 상서로움",
+"description": "국화는 맑은 아취와 높은 절개를 상징하는 吉祥(길상)의 꽃이다. 또한 늦은 서리를 견디면서 그 청초한 모습을 잃지 않는 국화의 생태는 길상의 징조 또는 상서의 상징으로 받아들여진다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=3207&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-03943",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "측면에는 두 개의 사각형으로 문양대로 구획하고 내부에 꽃을 나타내었다. 꽃은 가운데 둥근 씨방을 두고 외곽은 6장의 둥근 꽃잎과 잇닿아 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=51823&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01486",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"꽃"
+],
+"symbolism": "",
+"description": "풀꽃문은 화목·다복·다손·다남자·여인 등 다복을 기원하는 의미로 쓰인다. 풀꽃문은 대칭형을 이루며 간단하고 소박하게 표현되며 사실적인 문양보다는 단순화된 문양이 많이 나타나고 있는데, 여기에서 자연스러운 서민의 인식과 풍치를 발견할 수 있다. 풀꽃문은 자연을 소중하게 생각하고 자연에 순응할 줄 아는 사상에서 비롯되었다. 풀꽃문의 전성기는 조선시대 중반에 해당되며, 실용성을 위주로 하는 조선시대 공예의 이념을 잘 나타내면서 간결하고 활달한 멋을 느낄 수 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=20784&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-09028",
+"name_ko": "덩굴문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 덩굴문",
+"colors": [],
+"motifs": [
+"식물문"
+],
+"symbolism": "",
+"description": "화반의 가장자리에 윤곽선을 두르고 그 안에 덩굴문을 그려 장식하였다. 덩굴은 여의두문 형태로 덩굴의 양 끝이 동그랗게 말렸다. 여러 개의 덩굴이 서로 겹치게 그려져 화반 위를 가득 채워 장식하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=27743&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06955",
+"name_ko": "꽃문(花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문(花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "9개의 문양이 새겨져 있으며 수자문 한가지를 제외하고 나머지 8개의 문양은 모두 화문이다. 떡살은 대체로 형태에 따라 만들어지는 재료도 다른데 대체로 장방형은 나무로, 원형의 형태를 띄는 것들은 사기나 자기로 만들어진다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=1215&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00968",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"description": "국화는 동양에서 재배하는 관상식물 가운데 역사가 가장 오래된 꽃이며 매화, 난초, 대나무와 함께 사군자의 하나로 귀하게 여겨왔다. 원산지는 중국이며 재배를 시작한 시기는 당대이전으로 추정된다.  국화는 고려 충숙왕 때 전래된 것으로 『양화소록(養花小錄)』에 기록되어 있는데, 이때 국화에 대한 중국의 문화적 인식과 관념도 그대로 전해졌다. 국화 중에 특히 황국은 신비한 영약으로 이를 달여 마시면 장수한다고 믿었으며, 장수를 기원하는 의미에서 환갑, 진갑 등의 헌화로도 사용되었다. 국화문은 수술부분을 중심으로 작고 얇은 꽃잎이 촘촘히 붙어 있어 도안화하기에 매우 적당하다. 절지형 국화무늬는 꽃과 끝이 여러 갈래로 나누어진 잎을 줄기에 연결시켜 완전한 국화로 표현하였는데 주로 11, 12세기의 상감청자에 집중적으로 나타난다. 꽃부분만을 따서 도안화한 국화무늬는 13세기를 기점으로 등장하였다. 국화무늬는 중심무늬 외에도 보조무늬로 사용된 예가 많은데 이러한 형상은 도안화하기 쉬운 국화꽃의 생김새에서 기인한 것으로 추측된다. 보조무늬로 사용된 경우에는 주로 꽃잎만을 구성하거나 꽃잎을 중심으로 작은 잎들이 조그맣게 붙어 있는 형태이다.  국화는 맑은 아취와 높은 절개를 상징하는 꽃이다. 또한 국화의 생태는 늦은 서리를 견디면서 그 청초한 모습을 잃지 않아 길상의 징조 또는 상서의 상징으로 받아들여졌다. 국화무늬는 고려시대 도자기와 나전칠기 등에서 많이 나타난다. 국화가 핀 뜰에 참새가 날아드는 풍경은 민화 등에서 주로 그려졌다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=79478&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00216",
+"name_ko": "베갯모",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 모란문",
+"colors": [],
+"motifs": [
+"식물문",
+"모란",
+"잎사귀",
+"꽃"
+],
+"symbolism": "",
+"description": "모란꽃을 디자인하였다. 모란꽃은 번영과 창성, 아름다움과 행복의 상징이다. 줄기가 두 갈래로 갈라져 뻗어나가는 모습이며 갈라진 틈으로 작은 잎사귀들이 돋아 있어 풍성하다. 줄기의 끝에 커다란 모란이 피어있고 두 송이의 모란사이로 꽃봉오리가 보인다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1243&did=74824&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-02028",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"포도",
+"용"
+],
+"symbolism": "",
+"description": "포도문은 대개 포도덩굴을 달고 있는 포도덩굴문 형식을 말한다. 포도는 한 가지에 많은 열매를 맺는다 하여 풍요를 상징한다. 토양을 가리지 않고 아무 땅에서나 잘 자라며 겨울을 잘 넘기기 때문에 강인한 생명력을 상징하기도 한다. 생기 있게 뻗은 덩굴은 연속되는 수태를 뜻하고, 덩굴손이 용의 수염을 닮았다고 해서 큰 인물의 잉태의 의미를 갖는다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=15007&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-03657",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "식물의 잎을 표현한 무늬이다. 정확한 유래와 의미는 알 수 없지만 다양한 종류의 잎이 문양으로 나타났다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=35186&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-01284",
+"name_ko": "벽송사 범종루",
+"category": "문자문",
+"category_path": "디자인문양 > 문자문 > 기타",
+"colors": [],
+"motifs": [
+"문자문",
+"문자"
+],
+"symbolism": "",
+"description": "여러 개의 문자의 표현 중 범자 옴만을 살려서 디자인하였다. 유려한 글자는 마치 살아있는 듯이 느껴지며 외곽선을 더하여 강조한 모습이다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=964&did=27052&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-01231",
+"name_ko": "영탑사 대웅전 착고맥이",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 연덩굴문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"꽃"
+],
+"symbolism": "",
+"description": "연꽃잎은 둥글고 부드러운 곡선을 갖추고 있어 편안함을 준다. 귀금속류에 사용하여 우아함을 표현할 수도 있으며 인테리어 소품이나 공예품의 활용도 가능할 것이다. 의류에 사용했을 경우 여유로움을 보여주며 생명력을 느끼게 한다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=893&did=53424&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00503",
+"name_ko": "말뚝이탈",
+"category": "인물문",
+"category_path": "디자인문양 > 인물문 > 얼굴문",
+"colors": [
+"흑색"
+],
+"motifs": [
+"인물문",
+"원"
+],
+"symbolism": "벽사(辟邪)·액막이",
+"description": "사람의 얼굴을 해학적으로 표현하였다. 둥근 얼굴형을 가졌으며 눈, 코, 입, 귀를 모두 큼직하게 표현하였다. 코는 주먹코이며, 벌린 입사이로 보이는 이의 끝이 뾰족하다. 얼굴에 검은 점이 많이 나 있다. 얼굴문양은 벽사의 의미를 지닌다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1602&did=61596&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01013",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"구름",
+"국화",
+"꽃"
+],
+"symbolism": "길상(吉祥) · 상서로움",
+"description": "구연부에는 구름문을 청화로 시문하였다. 어깨 윗부분, 구연부와의 경계지점에 보조문양으로 여의두문을 두르고, 몸통에는 만개한 국화문을 배치하였다. 국화는 맑은 아취와 높은 절개를 상징하는 吉祥(길상)의 꽃이다. 또한 늦은 서리를 견디면서 그 청초한 모습을 잃지 않는 국화의 생태는 길상의 징조 또는 상서의 상징으로 받아들여졌다. 여의두문은 만사가 마음먹은대로 이루어지길 바라는 뜻을 담고 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=572&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00407",
+"name_ko": "안정사 칠성각",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃",
+"별"
+],
+"symbolism": "",
+"description": "꽃은 아름다운 것을 대표하는 장식문양으로 활용된다. 꽃의 아름다움은 다양한 표현으로 활용될 수 있으므로 꽃잎을 중심으로 디자인하였다. 꽃은 여성을 의미하기도 하므로 여성과 관련된 제품에 적용하는 것이 자연스럽고 패션과 관련된 디자인에도 활용될 수 있다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=4&did=27711&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00545",
+"name_ko": "보리암 보광전 수막새",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 연꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"구슬",
+"꽃"
+],
+"symbolism": "",
+"description": "연꽃의 꽃잎을 중심으로 정형화하여 디자인하였다. 연꽃과 외곽에 표현된 구슬이음무늬는 자연스럽게 어울리며 다양한 제품에 디자인 활용이 가능하다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=58&did=52441&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06499",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "여러 가지 꽃의 형태를 나타낸 문양으로 인간의 기원이나 바람이 소재선택의 기준이 되었다. 꽃은 각 시대의 사회적 배경과 사조, 토착신앙이라든가 종교 등에 따라서 각기 특색이 있으며 상징적인 뜻을 지니고 있다. 정확한 유래와 의미는 파악하기 어렵지만 도자나 회화 등 다양한 유물에 표현되었다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=80158&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00812",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"description": "국화는 동양에서 재배하는 관상식물 가운데 역사가 가장 오래된 꽃이며 매화, 난초, 대나무와 함께 사군자의 하나로 귀하게 여겨왔다. 원산지는 중국이며 재배를 시작한 시기는 당대이전으로 추정된다.  국화는 고려 충숙왕 때 전래된 것으로 『양화소록(養花小錄)』에 기록되어 있는데, 이때 국화에 대한 중국의 문화적 인식과 관념도 그대로 전해졌다. 국화 중에 특히 황국은 신비한 영약으로 이를 달여 마시면 장수한다고 믿었으며, 장수를 기원하는 의미에서 환갑, 진갑 등의 헌화로도 사용되었다. 국화문은 수술부분을 중심으로 작고 얇은 꽃잎이 촘촘히 붙어 있어 도안화하기에 매우 적당하다. 절지형 국화무늬는 꽃과 끝이 여러 갈래로 나누어진 잎을 줄기에 연결시켜 완전한 국화로 표현하였는데 주로 11, 12세기의 상감청자에 집중적으로 나타난다. 꽃부분만을 따서 도안화한 국화무늬는 13세기를 기점으로 등장하였다. 국화무늬는 중심무늬 외에도 보조무늬로 사용된 예가 많은데 이러한 형상은 도안화하기 쉬운 국화꽃의 생김새에서 기인한 것으로 추측된다. 보조무늬로 사용된 경우에는 주로 꽃잎만을 구성하거나 꽃잎을 중심으로 작은 잎들이 조그맣게 붙어 있는 형태이다.  국화는 맑은 아취와 높은 절개를 상징하는 꽃이다. 또한 국화의 생태는 늦은 서리를 견디면서 그 청초한 모습을 잃지 않아 길상의 징조 또는 상서의 상징으로 받아들여졌다. 국화무늬는 고려시대 도자기와 나전칠기 등에서 많이 나타난다. 국화가 핀 뜰에 참새가 날아드는 풍경은 민화 등에서 주로 그려졌다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=81987&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-03622",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"물고기",
+"연꽃",
+"꽃"
+],
+"symbolism": "",
+"description": "불교의 상징으로 여겨지는 연꽃은 다양한 불교 관련 유물에 장식되었다. 그러나 연꽃은 세계 각지에 자생하는 식물로서 불교 발생 이전부터 이집트, 중국, 인도 등에서 건축물이나 미술품의 장식 무늬로 널리 사용되어 왔다.  우리나라에서 연꽃문은 삼국시대 불교의 유입 이후로 우리나라의 많은 예술품과 생활도구에 연꽃이 표현되었다. 유교에서도 연꽃은 군자의 청빈과 고고함에 비유하였다. 도교에서는 팔선(八仙) 가운데 하나인 하선고(荷仙姑)가 가지고 다니는 신령스러운 꽃으로 받아들였다. 연꽃문양은 비단 종교미술에서만 나타난 것은 아니었다. 여성과 관련된 물품들에 새겨진 연꽃은 생명의 창조와 생식 번영의 상징이다. 연꽃을 나타낸 문양에는 종종 연꽃을 쪼고 있는 물새가 같이 나타나는데, 이는 생명의 씨앗을 획득한다는 것으로 곧 잉태를 의미하고 또한 득남(得男)을 뜻하기도 한다. 선비들이 사용하는 물건에 연꽃과 물새가 같이 나타날 때는 과거 급제를 기원하는 것이다. 즉 씨앗을 나타내는 한자어 과(顆)와 과거의 과(科)자를, 연꽃의 연(蓮)과 연달아를 의미하는 연(連)을 연결 시켜서 과거에 연달아 급제한다는 뜻이 된다. 이외에도 연꽃과 물고기가 같이 나타나는 문양은 생활의 여유로움을 의미하기도 한다. 연꽃문은 중심 무늬 외에 보조 무늬로도 많이 사용하였다. 보조무늬로 사용되는 연꽃무늬는 형태가 다양하여 단순하게 한 줄로만 배열한 것, 뒤쪽의 꽃잎이 보이도록 이중으로 표현한 것, 꽃잎의 모양을 완전히 변형시켜 사각 모양으로 도안한 것 등이 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=34906&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00763",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움 · 권위·왕실",
+"description": "국화는 동양에서 재배하는 관상식물 가운데 가장 역사가 오래된 꽃이며 매화, 난초, 대나무와 함께 사군자의 하나로 귀하게 여겨 왔다. 원산지는 중국이며 재배를 시작한 시기는 당대이전으로 추정된다. 국화는 「양화소록(養花小錄)」에서 고려 충숙왕 때 전래된 것으로 기록되어 있는데, 이때 국화에 대한 중국의 문화적 인식과 관념도 그대로 전해졌다. 국화 중에 특히 황국은 신비한 영약으로 이를 달여 마시면 장수한다고 믿었으며, 장수를 기원하는 의미에서 환갑, 진갑 등의 헌화로도 사용되었다. 국화문은 수술부분을 중심으로 작고 얇은 꽃잎이 촘촘히 붙어 있어 도안화하기에 매우 적당하다. 절지형 국화무늬는 꽃과 끝이 여러 갈래로 나누어진 잎을 줄기에 연결시켜 완전한 국화로 표현하였는데 주로 11, 12세기의 상감청자에 집중적으로 나타난다. 꽃부분만을 따서 도안화한 국화무늬는 13세기를 기점으로 출현하였다. 국화무늬는 중심 무늬외에도 보조무늬로 사용된 예가 많은데 이러한 형상은 도안화하기 쉬운 국화꽃의 생김새에서 기인한 것으로 추측된다. 보조무늬로 사용된 경우에는 주로 꽃잎만을 구성하거나 꽃잎을 중심으로 작은 잎들이 조그맣게 붙어 있는 형태이다. 국화는 맑은 아취와 높은 절개를 상징하는 꽃이다. 또한 늦은 서리를 견디면서 그 청초한 모습을 잃지 않는 국화의 생태는 길상의 징조 또는 상서의 상징으로 받아들여졌다. 국화는 고려시대 도자기와 나전칠기 등에서 많이 나타난다. 국화가 핀 뜰에 참새가 날아드는 풍경은 민화 등에서 주로 그려졌다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=63694&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00072",
+"name_ko": "경릉 난간",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 잎사귀문",
+"colors": [],
+"motifs": [
+"식물문",
+"잎사귀"
+],
+"symbolism": "",
+"description": "잎사귀는 둥글고 부드러운 곡선을 갖추고 있어 편안함을 준다. 귀금속류에 사용하여 우아함을 표현할 수도 있으며 인테리어 소품이나 공예품의 활용도 가능할 것이다. 화장품 등의 포장디자인에 사용했을 경우 아름다움을 보여주며 생명력을 느끼게 한다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=791&did=62114&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-02181",
+"name_ko": "기타",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 기타",
+"colors": [],
+"motifs": [
+"식물문",
+"잎사귀",
+"구슬",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "반구형을 중심으로 4매의 잎사귀 형태의 금판이 4방향으로 각각 뻗은 형태의 장식이다. 잎사귀는 원과 맞닿는 부분으로 갈수록 점차 좁아졌고, 양측 가장자리는 원에 닿아 있다. 잎사귀의 아랫면은 위로 솟아있다. 반구형의 꼭대기와 잎사귀의 중앙, 각 잎사귀 사이에는 둥근 영락(瓔珞, 구슬이나 귀금속을 꿰어 만든 장신구) 1개를 금줄을 꼬아 매달았다.    반구형의 중간 부분은 마치 꽃송이와 같고 네 개의 잎이 그 옆에 있는 것 같은 형태이다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=6415&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-04744",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "여러 가지 꽃의 형태를 나타낸 문양으로 인간의 기원이나 바람이 소재선택의 기준이 되었다. 꽃은 각 시대의 사회적 배경과 사조, 토착신앙이라든가 종교 등에 따라서 각기 특색이 있으며 상징적인 뜻을 지니고 있다. 정확한 유래와 의미는 파악하기 어렵지만 도자나 회화 등 다양한 유물에 표현되었다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=80479&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06867",
+"name_ko": "꽃문(花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문(花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "떡살면에 가운데 원을 중심으로 9개의 사선이 음각되어 꽃모양을 만들고 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=610&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-02363",
+"name_ko": "기타",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 기타",
+"colors": [],
+"motifs": [
+"식물문"
+],
+"symbolism": "",
+"description": "식물문의 하위분류에 들어가지 않는 기타의 식물 표현이 여기에 해당한다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=28217&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-08858",
+"name_ko": "덩굴문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 덩굴문",
+"colors": [],
+"motifs": [
+"식물문",
+"구슬"
+],
+"symbolism": "",
+"description": "주연부부분에 일정한 간격으로 구슬이음문이 둘러져 있다. 덩굴문 줄기가 가운데에서 시작하여 양 끝을 향하여 연속되는 파상곡선을 이루면서 좌우로 뻗어나가고 있다. 줄기 사이사이에 C자형의 잔가지로 장식되어 있다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=23984&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01929",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"꽃"
+],
+"symbolism": "장수(長壽)",
+"description": "매화는 늙은 줄기에서 새 가지가 나오며 추운 겨울을 견딘 후 꽃이 피기 때문에 늙거나 쇠퇴하지 않는 것을 뜻하였다. 매화 꽃잎이 다섯 장이므로 민간에서는 오복 [福, 祿, 壽, 喜, 財]을 표시하여 조선 시대에 많이 사용되었다. 또한 매화는 겨울과 봄이 교차하는 시기에 핀다고 해서 보춘화(報春花: 봄을 알리는 꽃)라는 별명을 가지고 있다. 이른 봄에 홀로 피어 봄의 소식을 전하고 맑은 향기와 우아한 신선의 운취가 있어 순결과 절개의 상징으로 널리 사랑받았다. 그런가 하면 매서운 추위에도 꿋꿋이 피는 매화의 생태는 인간의 고상한 품격에 비유되기도 하며, 겨울이 되어 잎이 지고 나면 일견 죽은 것 같으나 다음해 다시 꽃이 피는 속성을 지니고 있어 장수의 상징물로도 여겼다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=12316&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00305",
+"name_ko": "향천사 범종각 서까래",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 연꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"꽃"
+],
+"symbolism": "",
+"description": "연꽃은 불교와 관련된 유물에 장식문양으로 활용되거나 다양한 주제의 기물에 문양으로 표현되었다. 연꽃무늬는 여유로움이나 생명 등을 의미하는데 연꽃이 활짝 핀 모습을 중심으로 디자인하였다. 연꽃잎은 겹꽃으로 펼쳐져 있으며 끝부분이 뾰족한 편이다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1169&did=53918&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-05054",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "꽃은 아름다운 것, 아름다운 여자, 아름답고 화려한 시절 등을 비유한다. 여러 가지 꽃의 형태를 나타낸 문양은 인간의 기원이나 바람이 소재 선택의 기준이 되고 있다. 꽃은 각 시대의 사회적 배경과 사조, 토착신앙이라든가 종교 등에 따라서 각기 특색을 나타내며 상징적인 뜻을 지닌다. 정확한 유래와 의미는 파악하기 어렵지만 도자나 회화 등 다양한 유물에 표현되었다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=65923&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00131",
+"name_ko": "연화문수막새",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 연꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"꽃"
+],
+"symbolism": "",
+"description": "연꽃잎은 둥글고 부드러운 곡선을 갖추고 있어 편안함을 준다. 귀금속류에 사용하여 우아함을 표현할 수도 있으며 인테리어 소품이나 공예품의 활용도 가능할 것이다. 의류에 사용했을 경우 활짝 핀 연꽃의 문양은 여유로움을 보여주며 생명력을 느끼게 한다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=762&did=51212&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "ETC_PATTERN-00325",
+"name_ko": "기타",
+"category": "기타문",
+"category_path": "형태별문양 > 기타문 > 기타",
+"colors": [],
+"motifs": [
+"기타문",
+"기하",
+"문자",
+"산"
+],
+"symbolism": "",
+"description": "인물문, 동물문, 식물문, 인공물문, 자연산수문, 문자문, 기하문, 복합문에 분류에 속하지 않는 문양이 기타에 해당한다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=75625&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-02961",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"잎사귀",
+"꽃"
+],
+"symbolism": "",
+"description": "주머니의 뒷면에 작은 꽃을 수놓아 장식하였다. 가는 꽃줄기에 다양한 꽃들이 배치되었다. 만개한 꽃과 꽃봉오리, 반쯤 핀 꽃송이들이 뒤섞여 있고 줄기 사이사이로 잎사귀들이 돋아났다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=22052&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01688",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"매화",
+"대나무",
+"꽃"
+],
+"symbolism": "길상(吉祥)",
+"description": "국화는 사군자에 포함되는 꽃으로 선비들이 사용하는 생활도구에서 사군자가 차지하는 비중은 컸다. 선비의 기상과 절개를 상징하는 사군자(四君子:매화, 난, 국화, 대나무)로 단순히 아름다움만을 취하는 것이 아니라, 그 식물이 나타내는 의미를 본받고자 하는 의도를 알 수 있다. 국화꽃은 늦서리를 견딘다 하여 길상의 징조, 또는 절개의 상징으로 여겨 왔으며, 맑은 아취와 높은 절개를 상징하는 길상의 꽃으로 인식되곤 한다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=10134&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00480",
+"name_ko": "골무",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃",
+"원"
+],
+"symbolism": "",
+"description": "한 송이 활짝 핀 꽃을 표현하였다. 꽃은 종류와 모양에 따라 다른 상징적인 의미를 지니는데 아름답고 화려한 시절을 상징하는 대표적인 문양이다. 꽃잎은 다섯 장이며 테두리로 연결된 소박한 디자인이다. 꽃잎의 안쪽 면에 타원형을 표현하여 입체감을 주었다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1579&did=61498&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00310",
+"name_ko": "해인사 일주문",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "꽃무늬는 아름다움을 상징하며 다양한 형태로 제작되어 장식문양으로 활용되었다. 부리초의 꽃잎을 중심으로 디자인하였는데 사방으로 펼쳐진 꽃잎은 각기 다른 형태로 길쭉하며 자연스럽고 단순한 모습이다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1174&did=25715&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-01419",
+"name_ko": "각시탈",
+"category": "인물문",
+"category_path": "디자인문양 > 인물문 > 얼굴문",
+"colors": [],
+"motifs": [
+"인물문"
+],
+"symbolism": "벽사(辟邪)·액막이",
+"description": "벽사의 의미를 지닌 얼굴문양은 인테리어소품이나 생활용품 디자인에 활용할 수 있다. 해학적으로 표현한 모습은 아동용품에도 적합하다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=695&did=61570&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-03078",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"모란",
+"꽃"
+],
+"symbolism": "부귀 · 권위·왕실",
+"description": "중국이 원산지인 모란은 낙엽관목으로 키가 2m가량 되며, 꽃은 지름이 15㎝ 이상으로 매우 큰 편이다. 꽃잎이 중첩된 모양과 잎 가장자리의 갈라진 형태가 매우 화려하며 꽃 중의 왕이라 불렸다. 또한 풍성한 꽃잎은 부귀를 상징하여 부귀화(부귀화)라는 별칭으로 부르기도 하였다.  당나라 측천무후 때 장안에는 모란이 크게 번성하였다고 하며 그 이후 모란꽃은 번영과 창성, 미호와 행복의 상징으로 널리 애호되었다. 모란은 회화, 자수, 공예품 등 광범위한 영역에 걸쳐 표현되었는데 장미꽃과 함께 배치하여 부귀장춘(富貴長春), 수석이나 복숭아와 더불어 장명부귀(長命富貴)의 의미를 나타내기도 한다. 고려시대 청자에서 간결하게 도안된 모란이 쓰이기 시작하여 조선시대 분청사기를 비롯하여 청화백자 등에 표현하기도 하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=29301&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-06101",
+"name_ko": "꽃문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"꽃"
+],
+"symbolism": "",
+"description": "여러 가지 꽃의 형태를 나타낸 문양으로 인간의 기원이나 바람이 소재선택의 기준이 되었다. 꽃은 각 시대의 사회적 배경과 사조, 토착신앙이라든가 종교 등에 따라서 각기 특색이 있으며 상징적인 뜻을 지니고 있다. 정확한 유래와 의미는 파악하기 어렵지만 도자나 회화 등 다양한 유물에 표현되었다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=77127&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01596",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움",
+"description": "국화는 찬 서리를 맞고서도 그 우아한 형태를 잃지 않는다고 하여 선비의 절개와 굳은 기상을 표현하는 사군자였다. 또한 국화는 길상의 징조나 상서의 상징, 고상함과 품위의 의미로도 받아들여졌다. 국화는 영초(齡草)나 옹초(翁草)라고 불렸는데, 이는 장수를 의미하기 때문이다.",
+"source_url": "http://www.culture.go.kr/tradition/patternView.do?did=10225&reffer=shape&dpid=141&sType=03",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-08974",
+"name_ko": "덩굴문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 덩굴문",
+"colors": [],
+"motifs": [
+"식물문",
+"구슬",
+"기하"
+],
+"symbolism": "",
+"description": "상하주연부는 안쪽에 1줄의 돌대선을 두르고 구슬이음문을 나열하였다. 막새면에는 덩굴문이 장식되어 있는데 원줄기에서 여러 가닥으로 분기하였고 끝은 둥글게 마무리하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=22007&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "ETC_PATTERN-00819",
+"name_ko": "기타문",
+"category": "기타문",
+"category_path": "형태별문양 > 기타문 > 기타문",
+"colors": [],
+"motifs": [
+"기타문",
+"기하",
+"마름모",
+"꽃"
+],
+"symbolism": "",
+"description": "직사각형의 판에 마름모꼴을 반복하여 문양대를 나타내었다. 연속한 마름모꼴의 내부에는 각기 다른 문양을 표현하였는데 활짝 핀 꽃을 비롯하여 기하학적인 문양을 반복하였다. 정확한 의미는 알 수 없다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=51677&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-01028",
+"name_ko": "국화문(菊花文)",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문(菊花文)",
+"colors": [],
+"motifs": [
+"식물문",
+"국화"
+],
+"symbolism": "장수(長壽) · 길상(吉祥) · 상서로움",
+"description": "부채 위 가운데가 파인 세미선(細尾扇)이다. 부채면 하단의 자루 주위에는 종이를 오려 붙이는 전지기법을 이용하여 국화와 까치를 장식하였다. 국화는 찬 서리를 맞고서도 그 우아한 형태를 잃지 않는다고 하여 선비의 절개와 굳은 기상을 표현하는 사군자였다. 또한 국화는 길상의 징조나 상서의 상징, 고상함과 품위의 의미로도 받아들여졌다. 국화는 영초(齡草)나 옹초(翁草)라고 불렸는데, 이는 장수를 의미하기 때문이다. 까치는 예로부터 좋은 소식을 전해 준다 하여 희작으로 사랑을 받았다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=990&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+},
+{
+"id": "DESIGN_PATTERN-00198",
+"name_ko": "수원 화성 여민각 추녀",
+"category": "식물문",
+"category_path": "디자인문양 > 식물문 > 연꽃문",
+"colors": [],
+"motifs": [
+"식물문",
+"연꽃",
+"꽃",
+"원",
+"해"
+],
+"symbolism": "",
+"description": "연꽃이 활짝 핀 모습을 디자인하였다. 둥근 씨방에서 꽃잎이 사방팔방으로 뻗어나간 형태로 중앙의 씨방은 태양을 상징하고 꽃잎은 연꽃을 상징한다. 이런 형태의 꽃을 태평화라고 부르는데 천하가 태평해 만사가 평안하기를 바라는 기원을 담고 있는 디자인이다.",
+"source_url": "http://www.culture.go.kr/tradition/designPatternView.do?seq=1225&did=59968&reffer=shape",
+"license": "저작권확보(저작권출처표시)"
+},
+{
+"id": "PLANT_PATTERN-00976",
+"name_ko": "국화문",
+"category": "식물문",
+"category_path": "형태별문양 > 식물문 > 국화문",
+"colors": [],
+"motifs": [
+"식물문",
+"국화",
+"꽃"
+],
+"symbolism": "",
+"description": "만월대에서 출토된 청자상감국화문접시이다. 접시 안쪽의 바닥부분에 국화꽃무늬를 백상감하여 나타내었다. 그 둘레에는 두 줄의 동심원을 돌리고 여의두문을 더하여 표현하였다.",
+"source_url": "http://www.culture.go.kr/tradition/patternOrigin.do?did=79642&reffer=use&dpid=&sType=01",
+"license": "이미지-저작권확보(저작권출처표시)"
+}
+]
+}
