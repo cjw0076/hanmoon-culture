@@ -29,6 +29,11 @@
   .prov{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
   .prov-item{font-size:.84rem;padding:5px 0;border-bottom:1px solid #2a2217}
   .prov-item a{color:var(--acc2)}
+  .prov-item{display:flex;gap:10px;align-items:flex-start}
+  .prov-img{width:64px;height:64px;flex:0 0 64px;border-radius:6px;background:#fff;object-fit:contain;border:1px solid var(--line)}
+  .rec{display:flex;gap:12px}
+  .rec-img{width:84px;height:84px;flex:0 0 84px;border-radius:8px;background:#fff;object-fit:contain;border:1px solid var(--line)}
+  .rec-body{flex:1;min-width:0}
   .score{color:var(--acc);font-variant-numeric:tabular-nums}
   .rec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
   .rec .nm{font-weight:700}.rec .desc{font-size:.85rem;color:#d8c8a8;margin:4px 0}
@@ -68,20 +73,27 @@
       <button onclick="doSearch()">검색</button>
     </div>
     <div id="searchres"></div>
-    <p class="sub">11,716개 실제 문양 레코드에 대해 브라우저에서 직접 TF-IDF 유사 토큰 검색을 수행합니다(서버 없음).</p>
+    <p class="sub">정적 데모 한계 안내: 본 의미검색 엔진은 서버/CLI에서 <b>한국어 문장임베딩 모델(ko-sbert, 768차원)</b>로 전체 11,716건을 검색합니다(상단 "그라운디드 생성 예시"의 결과가 그 출력). 이 정적 페이지는 서버가 없어, 검색 탭은 샘플 60건 대상 경량 토큰-오버랩 폴백으로만 동작합니다(실제 임베딩 검색 아님 — 정직 표기).</p>
   </section>
 </main>
 <footer id="foot"></footer>
 
 <script>
 let DATA, RECS=[];
+function imgTag(url,alt,cls){
+  return url?`<img class="${cls}" src="${url}" alt="${(alt||'').replace(/"/g,'')}" loading="lazy"
+    onerror="this.style.display='none'"/>`:'';
+}
 function provBlock(prov){
-  return `<div class="prov"><h3>출처 추적 (provenance) — 실제 문양 레코드</h3>` +
+  return `<div class="prov"><h3>출처 추적 (provenance) — 실제 문양 레코드 + 원천 이미지</h3>` +
     prov.map(p=>`<div class="prov-item">
-      <b>${p.name_ko||p.id}</b> <span class="score">match ${p.match_score}</span>
+      ${imgTag(p.image_url,p.name_ko,'prov-img')}
+      <div><b>${p.name_ko||p.id}</b> <span class="score">match ${p.match_score}</span>
       · ${p.category||''} ${p.symbolism?('· '+p.symbolism):''}<br>
       <a href="${p.source_url}" target="_blank">${p.source_url}</a>
-      <span class="sub">· ${p.license||''}</span></div>`).join('') + `</div>`;
+      <span class="sub">· ${p.license||''}</span>
+      ${p.image_url?'<span class="sub"> · 원천 이미지(culture.go.kr) 연결</span>':''}</div></div>`).join('')
+    + `</div>`;
 }
 function renderGen(){
   document.getElementById('gen').innerHTML = DATA.examples.map(e=>`
@@ -97,14 +109,16 @@ function renderGen(){
     </div>`).join('');
 }
 function recCard(r){
-  return `<div class="rec"><div class="nm">${r.name_ko} <span class="sub">· ${r.category_path||r.category}</span></div>
+  return `<div class="rec">${imgTag(r.image_url,r.name_ko,'rec-img')}<div class="rec-body">
+    <div class="nm">${r.name_ko} <span class="sub">· ${r.category_path||r.category}</span></div>
     <div class="desc">${(r.description||'').slice(0,160)}</div>
     <div>${(r.motifs||[]).slice(0,6).map(m=>`<span class="tag">${m}</span>`).join('')}${(r.colors||[]).map(c=>`<span class="tag">${c}</span>`).join('')}</div>
-    <div class="sub"><a href="${r.source_url}" target="_blank">${r.source_url}</a> · ${r.license||''}</div></div>`;
+    <div class="sub"><a href="${r.source_url}" target="_blank">${r.source_url}</a> · ${r.license||''}</div>
+    </div></div>`;
 }
 function renderBrowse(){
   document.getElementById('browse').innerHTML =
-    `<p class="sub">전체 11,716건 중 무작위 60건 (한국문화정보원 공공데이터, 출처 URL은 culture.go.kr 실링크)</p>` +
+    `<p class="sub">전체 11,716건 중 데모 샘플 60건 (한국문화정보원 공공데이터, 출처 URL은 culture.go.kr 실링크)</p>` +
     DATA.browse.map(recCard).join('');
 }
 // minimal client-side TF-IDF-ish: char-bigram overlap score over real corpus
@@ -129,12 +143,18 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
 fetch('data.json').then(r=>r.json()).then(j=>{
   DATA=j; RECS=j.browse;
   const m=j.meta||{}, st=j.stats||{};
+  const be=st.embedding_backend, beLabel = be==='sbert-ko'
+    ? `의미검색 엔진: 한국어 문장임베딩 모델 ${st.embedding_model} (${st.embedding_dim}차원, CPU)`
+    : `의미검색 엔진: ${st.embedding_model||'TF-IDF'} (임베딩 모델 미가용 시 폴백)`;
+  const nImg = st.records_with_image||0;
   document.getElementById('srcline').textContent=
     `${m.provider||''} · 총 ${st.n_records?.toLocaleString()||''}개 문양 레코드 · ${m.license||''}`;
   document.getElementById('datanote').innerHTML=
-    `<b>데이터 등급: ${m.data_grade||'REAL'}</b> — ${m.note||''} 색/모티프/상징은 각 레코드의 실제 설명·분류에서 추출(근거 substring 존재). 생성층은 검색된 실제 문양에서 결정론적으로 파생되는 grounded-procedural SVG(확산모델 아님, 정직 표기).`;
+    `<b>데이터 등급: ${m.data_grade||'REAL'}</b> — ${m.note||''} 색/모티프/상징은 각 레코드의 실제 설명·분류에서 추출(근거 substring 존재).<br>`+
+    `<b>AI:</b> ${beLabel}. 생성층은 검색된 실제 문양에서 결정론적으로 파생되는 grounded-procedural SVG(확산모델 아님, 정직 표기).<br>`+
+    `<b>원천 이미지:</b> 디자인문양 상세페이지에서 실제 패턴 이미지 ${nImg.toLocaleString()}건을 스크래핑·연결(culture.go.kr, HTTP 200 검증). 식물문/기타문 상세페이지는 plain GET 미노출이라 이미지 미연결(URL 추정 안 함).`;
   document.getElementById('foot').innerHTML=
-    `한문양 HanMoon 프로토타입 · 실데이터: 한국문화정보원 전통문양(공공데이터포털, 무인증·무로그인) · 검색·생성·출처추적 100% 실데이터 · 합성 데이터 없음`;
+    `한문양 HanMoon 프로토타입 · 실데이터: 한국문화정보원 전통문양(공공데이터포털, 무인증·무로그인) · 의미검색=`+(be==='sbert-ko'?'ko-sbert 문장임베딩':'TF-IDF 폴백')+` · 원천 패턴 이미지 ${nImg}건 연결 · 생성·출처추적은 실데이터 기반 · 합성 데이터 없음`;
   renderGen(); renderBrowse();
 });
 </script>
